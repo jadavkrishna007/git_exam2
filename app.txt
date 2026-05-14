@@ -1,4 +1,8 @@
 hello world
 second line
 feature work
+<<<<<<< HEAD
 main version
+=======
+dev version
+>>>>>>> dev
